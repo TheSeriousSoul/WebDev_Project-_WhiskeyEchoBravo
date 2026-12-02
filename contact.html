@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Clarity+City:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Thompson's Trims About</title>
+        <script src="scripts/contact.js"></script>
+    </head>
+    <body>
+        <h1>Contact Us</h1>
+    <nav> 
+	    <ul>
+	        <li><a href="index.html" title="Home Page">Home</a></li>
+            <li><a href="about.html" title="The page you are on">About Me</a></li>
+	        <li><a href="contact.html" title="The page you are on" class="current_page">Contact Us</a></li>
+	    </ul>
+    </nav>
+        <!-- add your own content below -->
+         <article>
+
+         </article>
+
+         <article>
+			<br>
+            <label>Your Name:</label><br>	
+                <form name="myForm" onsubmit="validateForm()" >
+                <input type="text" name="fname" placeholder="Name goes Here" size="30">
+                <input type="submit" value="Submit" >
+                </form>
+				<br>
+				<br>
+				<label>Your Email:</label><br>
+				<input name="email" type="email" placeholder="Email goes Here" size="30">
+				<br>
+				<br>
+				<br>
+				<br>
+                <div class="dropdown">
+                <button onclick="myFunction()" class="dropbtn">Click here to select a service</button>
+                    <div id="myDropdown" class="dropdown-content">
+                        <a href="#">Hair</a>
+                        <a href="#">Nails</a>
+                        <a href="#">Make Up</a>
+                    </div>
+                </div>
+                <div class="dropdown1">
+                <button onclick="myFunction1()" class="dropbtn1">Click here to select an inquiry type</button>
+                    <div id="myDropdown1" class="dropdown-content1">
+                        <a href="#">Booking</a>
+                        <a href="#">Product Recommedations</a>
+                        <a href="#">General</a>
+                    </div>
+                </div>
+                <br>
+                <br>
+				<label>Additional Details:</label><br>
+				<textarea class="message" cols="40" rows="5" maxlength="400" name="message" placeholder="Please let us know of any additional details we may need to know here"></textarea>
+        </article>
+         <footer>Website by TU856 team</footer>
+    </body>
+</html>
